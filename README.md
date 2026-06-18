@@ -1,7 +1,5 @@
 # Programação em C - Tutorial Interativo
 
-![Visual do site](https://github.com/user-attachments/assets/6b86a846-744c-4b9d-adf6-5e8a55180079)
-
 Um site educativo em HTML e CSS que apresenta um tutorial introdutório de programação em C. O projeto organiza os principais tópicos da linguagem em páginas separadas e oferece um design responsivo para o usuário navegar em desktop e dispositivos móveis.
 
 ## Estrutura do Projeto
@@ -23,7 +21,7 @@ Um site educativo em HTML e CSS que apresenta um tutorial introdutório de progr
 
 ## Como usar
 
-1. [Acesse o site aqui](https://adrian-shift.github.io/Area-Code/).
+1. [Acesse o site aqui](https://adrian-shift.github.io/Site-Code/).
 2. Clique nos links de navegação para acessar os tópicos.
 3. Use a visualização no celular para testar o layout responsivo.
 
